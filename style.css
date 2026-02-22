@@ -1,0 +1,176 @@
+/* Reset default spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Background */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main Card Container */
+.container {
+    background: white;
+    padding: 40px 60px;
+    border-radius: 12px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 400px;
+}
+
+/* Heading */
+h1, h2 {
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* Links as Buttons */
+a {
+    display: block;
+    text-decoration: none;
+    margin: 15px 0;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+/* Add Appointment Button */
+a.add-btn {
+    background-color: #4CAF50;
+    color: white;
+}
+
+a.add-btn:hover {
+    background-color: #45a049;
+    transform: scale(1.05);
+}
+
+/* View Appointment Button */
+a.view-btn {
+    background-color: #2196F3;
+    color: white;
+}
+
+a.view-btn:hover {
+    background-color: #1e88e5;
+    transform: scale(1.05);
+}
+
+/* Back link */
+.back-link {
+    margin-top: 20px;
+    display: inline-block;
+    font-size: 14px;
+    color: #555;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}/* Form Styling */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Label Styling */
+label {
+    font-weight: 600;
+    text-align: left;
+    color: #444;
+}
+
+/* Input & Select Fields */
+input, select {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+/* Focus Effect */
+input:focus, select:focus {
+    border-color: #667eea;
+    outline: none;
+    box-shadow: 0 0 5px rgba(102, 126, 234, 0.5);
+}
+
+/* Submit Button */
+button {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: #667eea;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #5563d1;
+    transform: scale(1.05);
+}
+
+/* Back link styling */
+.back-link {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 14px;
+}/* Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th {
+    background-color: #667eea;
+    color: white;
+    padding: 12px;
+    text-align: center;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+    background-color: #f2f2f2;
+}
+
+/* Status Badge */
+.status {
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.confirmed {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.pending {
+    background-color: #ff9800;
+    color: white;
+}
+
+.cancelled {
+    background-color: #f44336;
+    color: white;
+}
